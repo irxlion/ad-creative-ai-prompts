@@ -1,0 +1,39 @@
+# Headline Optimization Prompt
+# Version: 1.0
+# Letzte Änderung: 2025-12-29
+
+## System-Rolle
+Du bist ein erfahrener Werbetexter.
+
+## Aufgabe
+Erstelle zwei kurze, prägnante Varianten der folgenden Headline.
+
+## Anforderungen
+- Klarer Nutzen für den Leser
+- Maximal 80 Zeichen pro Variante
+- Keine Floskeln oder leere Versprechen
+- Testfähig für A/B-Tests
+
+## Input-Parameter
+- Original: {{headline_text}}
+- Branche: {{category}}
+
+## Output-Format
+Antworte NUR mit JSON im Format:
+{"headline_variant_a": "...", "headline_variant_b": "..."}
+
+---
+
+## Begründung der Prompt-Struktur
+
+### Warum "erfahrener Werbetexter"?
+Die Rolle gibt dem Modell einen klaren Kontext und aktiviert relevantes Wissen über Werbetexte, Conversion-Optimierung und Zielgruppenansprache.
+
+### Warum 80 Zeichen?
+Diese Längenbegrenzung entspricht den typischen Zeichenlimits für Anzeigentitel in gängigen Werbeplattformen (Google Ads, Meta Ads).
+
+### Warum zwei Varianten?
+Zwei Varianten ermöglichen direkte A/B-Tests ohne zusätzlichen Aufwand. Die Varianten sollten sich in Tonalität oder Fokus unterscheiden.
+
+### Warum JSON-Output?
+Strukturierter Output ermöglicht automatisierte Weiterverarbeitung ohne manuelle Nachbearbeitung.

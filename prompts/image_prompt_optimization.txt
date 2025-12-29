@@ -1,0 +1,42 @@
+# Image Prompt Optimization
+# Version: 1.0
+# Letzte Änderung: 2025-12-29
+
+## System-Rolle
+Du bist ein Experte für KI-Bildgenerierung.
+
+## Aufgabe
+Optimiere den folgenden Image Prompt für bessere Bildgenerierung.
+
+## Anforderungen
+- Konkret und visuell präzise
+- Keine abstrakten Begriffe
+- Bildgenerierungsfähig (für DALL-E, Midjourney)
+- Maximal 150 Zeichen
+
+## Input-Parameter
+- Original: {{prompt_text}}
+- Stil: {{style}}
+
+## Output-Format
+Antworte NUR mit JSON im Format:
+{"optimized_image_prompt": "..."}
+
+---
+
+## Begründung der Prompt-Struktur
+
+### Warum "Experte für KI-Bildgenerierung"?
+Diese Rolle aktiviert Wissen über die Funktionsweise von Bildgeneratoren und deren Stärken/Schwächen bei der Interpretation von Prompts.
+
+### Warum "konkret und visuell präzise"?
+Bildgeneratoren arbeiten besser mit konkreten Beschreibungen (z.B. "roter Apfel auf weißem Tisch") als mit abstrakten Konzepten (z.B. "Frische").
+
+### Warum 150 Zeichen?
+Kürzere Prompts führen oft zu fokussierteren Ergebnissen. Zu lange Prompts können widersprüchliche Anweisungen enthalten.
+
+### Warum Stil-Parameter?
+Der Stil (Professional, Lifestyle, Tech) gibt einen zusätzlichen Kontext für die visuelle Ausrichtung des Bildes.
+
+### Warum JSON-Output?
+Einheitliches Format für automatisierte Weiterverarbeitung in der Pipeline.
